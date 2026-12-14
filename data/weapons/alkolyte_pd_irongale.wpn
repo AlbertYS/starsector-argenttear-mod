@@ -30,7 +30,7 @@
     "particleSizeRange": 20,
     "spread": 9
   },
-  "projectileSpecId": "alkolyte_flak_small",
+  "projectileSpecId": "alkolyte_irongale_shot",
   "renderHints": [
     RENDER_BARREL_BELOW
   ],
